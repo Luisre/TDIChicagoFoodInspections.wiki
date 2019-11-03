@@ -1,2 +1,3 @@
 Welcome to the TDIChicagoFoodInspections wiki!
 
+![RiskLevelLocation](https://user-images.githubusercontent.com/6981336/68091657-84e03300-fe82-11e9-9cb9-ee43e9b30538.png)
