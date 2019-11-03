@@ -1,1 +1,5 @@
 Welcome to the TDIChicagoFoodInspections wiki!
+
+file:///home/luisre/Escritorio/TDIarrested/RiskLevelLocation.png
+file:///home/luisre/Escritorio/TDIarrested/RatioZipCode.png
+
